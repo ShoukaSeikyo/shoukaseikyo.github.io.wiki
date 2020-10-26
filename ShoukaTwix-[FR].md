@@ -1,1 +1,1 @@
-Page principale du ShoukaTwix
+## Section [Général](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/wiki/%5BFR%5D-Section-G%C3%A9n%C3%A9ral)
