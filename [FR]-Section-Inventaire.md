@@ -13,6 +13,9 @@ Permet de récolter les objets du même type en glissant le curseur par dessus t
 ### Wheel Moving
 Permet de transférer les objets d'un inventaire à l'autre avec la molette de la souris.
 
+### Refill Craft
+Réplique un clic sur la dernière recette utilisée du livre de recettes.
+
 ### Filtering Items
 Permet de jeter automatiquement les objets du même type que ceux sélectionnés par la touche `Filtering Item` lorsque l'inventaire est ouvert.
 Maintenir la touche **Shift** empêche de jeter les objets.
