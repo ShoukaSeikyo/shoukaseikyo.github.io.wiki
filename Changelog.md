@@ -1,3 +1,13 @@
+# 0.0.6-beta
+```
+— On ignore la 0.0.5.
+— Ajout de la fonctionnalité pour poser les blocs selon certaines conditions. Implémentation temporaire via un bouton configurable.
+— Correction d'incompatibilité dû à l'utiliser du @Overwrite de Fabric.
+— Correction du menu en boucle lors de la reconnexion automatique.
+— Ajout du Borderless Fullscreen, activable via la touche F11 du jeu. Le comportement par défaut est activable via les touches Ctrl+F11.
+— """Optimisation du code"""
+```
+
 # 0.0.4
 ```
 — Changement automatique d'outil lorsque l'outil courant n'est pas optimal pour le bloc.
