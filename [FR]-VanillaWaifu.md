@@ -1,0 +1,135 @@
+# Qu'est-ce que le VanillaWaifu ?
+
+Le nom est composé du mode de jeu basique de MineCraft nommé _« Vanilla »_ combiné au mot _« [Waifu](https://fr.wiktionary.org/wiki/waifu) »_.
+Le mod a pour principe d'ajouter des fonctionnalités au jeu avec seulement les éléments déjà présents permettant aux joueurs de pouvoir se connecter à un serveur sans devoir ajouter à leur client MineCraft.
+
+***
+
+# Téléchargement
+
+Le mod est présentement en bêta fermée sur le serveur de ShoukaSeikyo — accessible à tous ses [subs](https://www.twitch.tv/subs/shoukaseikyo).
+
+***
+
+# Fonctionnalités
+
+## Coffre à liste blanche
+
+Les coffres peuvent être protégés contre l'ouverture de joueurs non-autorisés, contre la destruction et l'extraction par hoppers.
+
+Il suffit de mettre un coffre dans l'inventaire de [l'établi](https://minecraft.fandom.com/fr/wiki/%C3%89tabli) de tous les joueurs pour les ajouter.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_111303.png?raw=true)
+
+La liste blanche est retirée lorsque le coffre est détruit par un joueur autorisé.
+Le coffre n'est pas protégé par la destruction causée par [l'ender dragon](https://minecraft.fandom.com/fr/wiki/Ender_Dragon).
+
+***
+
+## Four enchanté
+
+Les fours peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+
+![](https://raw.githubusercontent.com/ShoukaSeikyo/shoukaseikyo.github.io/master/images/shot_210722_110448.png)
+
+> SMITE
+> 
+> Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
+
+> EFFICIENCY
+> 
+> Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
+
+
+> FORTUNE
+> 
+> Augmente le nombre d'objets résultant de la cuisson.
+
+> FLAME
+> 
+> Permet de ne pas consommer de carburant lorsque le four est inactif.
+
+> UNBREAKING
+> 
+> Augmente la durée des carburants.
+
+> FIRE_ASPECT
+> 
+> Augmente la durée des carburants.
+
+***
+
+## Alambic enchanté
+
+Les [alambics](https://minecraft.fandom.com/fr/wiki/Alambic) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_111525.png?raw=true)
+
+> BANE OF ARTHROPODS
+> 
+> Diminue la durée d'infusion de l'ingrédient.
+
+> EFFICIENCY
+> 
+> Diminue la durée d'infusion de l'ingrédient.
+
+> UNBREAKING
+> 
+> Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
+
+> FIRE_ASPECT
+> 
+> Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
+
+> SILK TOUCH
+> 
+> Désactive l'extraction des potions lorsque l'alambic est en cours d'infusion.
+
+***
+
+## Entonnoir enchanté
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_114142.png?raw=true)
+
+Les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+
+> EFFICIENCY
+> 
+> Diminue la durée d'inactivité de l'entonnoir.
+
+> SILK TOUCH
+> 
+> Permet à l'entonnoir de garder un objet dans chacun des emplacements de son inventaire.
+
+> MENDING
+> 
+> Permet à l'entonnoir de transférer l'objet dans l'emplacement correspondant à la puissance de redstone reçue par celui-ci.
+
+***
+
+## CloudBox
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_115316.png?raw=true)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_115333.png?raw=true)
+
+Les [boîtes de shulker](https://minecraft.fandom.com/fr/wiki/Bo%C3%AEte_de_Shulker) peuvent maintenant accéder à un système de stockage virtuel où elles partagent le même contenu.
+
+Pour connecter une boîte au système, il suffit de la renommer et de la combiner avec un coffre de l'end dans un établi.
+
+Un nom préfixé de deux points `:` ne peut être créé que par le joueur. Ce canal est défini comme privé.
+
+***
+
+## Tentation animale
+
+Les animaux pouvant se reproduire vont maintenant chercher les objets au sol contenant la nourriture dont ils ont besoin pour le faire.
+
+***
+
+## Artisanat automatisé
+
+L'établi peut maintenant être couplé à un distributeur pointant vers celui-ci pour automatiser l'artisanat.
+
+Lorsque le distributeur reçoit un signal de redstone, l'inventaire de celui-ci est comparé aux recettes pour éjecter l'objet au travers de l'établi.
+
+<img src="https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_120458.png?raw=true" width="360" height="211">
