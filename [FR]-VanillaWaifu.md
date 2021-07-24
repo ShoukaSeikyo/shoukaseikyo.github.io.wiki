@@ -118,6 +118,8 @@ Pour connecter une boîte au système, il suffit de la renommer et de la combine
 
 Un nom préfixé de deux points `:` ne peut être créé que par le joueur. Ce canal est défini comme privé.
 
+Lorsqu'elle est cassée, si elle n'était pas publique ou que le propriétaire du canal privé n'était pas celui qui l'a cassé, elle perd son canal.
+
 ***
 
 ## Tentation animale
