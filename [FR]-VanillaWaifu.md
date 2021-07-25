@@ -128,6 +128,12 @@ Les animaux pouvant se reproduire vont maintenant chercher les objets au sol con
 
 ***
 
+## Meilleure faux
+
+La faux peut retirer les pousses et les replanter directement avec un clic droit.
+
+***
+
 ## Artisanat automatisé
 
 L'établi peut maintenant être couplé à un distributeur pointant vers celui-ci pour automatiser l'artisanat.
