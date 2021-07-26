@@ -1,35 +1,21 @@
 # Fabric
 Tous les mods utilisés par Shouka fonctionne sous le ModLoader Fabric: [https://fabricmc.net/](https://fabricmc.net/)
 
-## VoxelMap
-MiniMap.
+## [VoxelMap](https://www.curseforge.com/minecraft/mc-mods/voxelmap)
 
-[Sur CurseForge](https://www.curseforge.com/minecraft/mc-mods/voxelmap)
+## [Light Overlay](https://www.curseforge.com/minecraft/mc-mods/light-overlay)
 
-## Light Overlay
-Affiche avec des croix jaunes ou rouges la présence de zone où les monstres peuvent apparaître.
-
-[Light Overlay sur CurseForge](https://www.curseforge.com/minecraft/mc-mods/light-overlay)
-
-## ModMenu
-Affiche la liste des mods dans le menu du jeu.
-
-[ModMenu sur CurseForge](https://www.curseforge.com/minecraft/mc-mods/modmenu)
+## [ModMenu](https://www.curseforge.com/minecraft/mc-mods/modmenu)
 
 ## ShoukaTwix
 Ajoute plein de petites fonctions utilitaires développées par Shouka.
 
 **N'est disponible que pour ses subs, les subs Tier 3 de MLDEG et les subs Tier 2 de Aurelien_Sama.**
 
-## ShulkerBoxTooltip
-Affiche l'intérieur des Shulker Box directement dans l'inventaire.
+## [ShulkerBoxTooltip](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip)
 
-[ShulkerBoxTooltip sur CurseForge](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip)
+## [Lambda Dynamic Lights](https://modrinth.com/mod/lambdynamiclights)
 
-## Sodium
+## [Lambda Better Grass](https://modrinth.com/mod/lambdabettergrass)
 
-## Lambda Dynamic Lights
-
-## Lambda Better Grass
-
-## Iris
+## [Iris & Sodium](https://github.com/IrisShaders/Iris-Installer/)
