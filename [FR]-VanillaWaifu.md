@@ -151,7 +151,7 @@ Si un bloc ayant un inventaire se trouve de l'autre côté de l'établi, l'objet
 
 Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs.
 
-> Deux hâches: Les bûches se cassent autour d'une bûche que le joueur détruit.
+> Deux haches: Les bûches se cassent autour d'une bûche que le joueur détruit.
 
 ***
 
