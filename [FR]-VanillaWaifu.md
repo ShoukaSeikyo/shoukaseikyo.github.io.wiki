@@ -147,14 +147,30 @@ Si un bloc ayant un inventaire se trouve de l'autre côté de l'établi, l'objet
 
 ***
 
+## Transfert d'enchantements
+
+Un livre ainsi qu'un outil enchanté dans une meule peuvent maintenant récupérer les enchantements de l'outil.
+
+Le transfert d'enchantements a un coût fixe de 30 niveaux et n'affichera rien si le joueur n'a pas assez de niveaux.
+
+***
+
 ## Double outils
 
-Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs.
+Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs. Les deux outils sont endommagés lors de l'utilisation.
 
-> Deux haches: Les bûches se cassent autour d'une bûche que le joueur détruit.
+> HACHE
+> Les bûches se cassent autour d'une bûche que le joueur détruit.
 
+> PIOCHE ET PELLE
+> Les blocs adjacents sont détruits en même temps.
+
+> FAUX
+> Toutes pousses à maturité dans la ligne que le joueur regarde sont récoltés avec un clic droit.
 ***
 
 ## Autres
 
 > Les blocs de kelp se cassent instantanément sur toute la hauteur et se combinent directement en un seul stack d'objets.
+
+> Les coordonnées de la mort du joueur sont inscrites dans son message de mort.
