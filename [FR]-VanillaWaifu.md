@@ -166,7 +166,7 @@ Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets
 > Les blocs adjacents sont détruits en même temps.
 
 > FAUX
-> Toutes pousses à maturité dans la ligne que le joueur regarde sont récoltés avec un clic droit.
+> Toutes pousses à maturité dans la ligne — dans une limite de 15 blocs — que le joueur regarde sont récoltés avec un clic droit.
 ***
 
 ## Autres
