@@ -8,3 +8,14 @@ Le mod est présentement disponible à mes [abonnés sur Twitch](https://www.twi
 
 ## Configuration et Explications
 
+## Changelog
+
+```
+0.5.2
+Correction d'un crash dans le menu d'édition des touches.
+
+0.5.1
+Correction d'un crash si le fichier de configuration n'était pas présent dans le dossier de configuration.
+0.5.0
+Version initiale.
+```
