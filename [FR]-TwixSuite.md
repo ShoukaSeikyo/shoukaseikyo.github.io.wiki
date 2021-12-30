@@ -11,6 +11,14 @@ Le mod est présentement disponible à mes [abonnés sur Twitch](https://www.twi
 ## Changelog
 
 ```
+0.5.3
+Ajout du bouton d'accès au menu TwixSuite dans le menu d'édition des touches.
+Ajout du craft rapide pour les stonecutters.
+Ajout de la vente rapide pour les marchants.
+Retour du Lava Clear View avec plusieurs modes (None, Low, Medium, High.)
+Modification du comportement de la sélection automatique d'outils pour empêcher de sélectionner un outil protégé contre la destruction.
+Correction d'une petite typo.
+
 0.5.2
 Correction d'un crash dans le menu d'édition des touches.
 
