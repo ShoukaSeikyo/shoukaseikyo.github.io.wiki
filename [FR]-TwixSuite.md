@@ -5,6 +5,17 @@ Anciennement nommé ShoukaTwix, TwixSuite est un ensemble de petits utilitaires 
 ## Changelog
 
 ```
+
+0.5.6
+Ajout du contrôle du FOV.
+Intégration au ReplayMod pour la gestion du temps et du FOV.
+Retrait complet de l'API Fabric
+
+0.5.5
+Ajout du retrait de la pluie lors du Local time.
+0.5.4
+Correction d'un crash lors de la présence de OptiFine; Le Lava Clear View ne fonctionne pas lorsque le mod est présent.
+
 0.5.3
 Ajout du bouton d'accès au menu TwixSuite dans le menu d'édition des touches.
 Ajout du craft rapide pour les stonecutters.
