@@ -5,6 +5,11 @@ Anciennement nommé ShoukaTwix, TwixSuite est un ensemble de petits utilitaires 
 ## Changelog
 
 ```
+0.5.7
+Correction d'un crash lors de l'appui sur la touche pour jeter les objets dans l'inventaire.
+Correction du craft rapide dans les stonecutters.
+Ajout d'options pour la sélection de l'outil automatique.
+Retour du déplacement d'objets par la molette.
 
 0.5.6
 Ajout du contrôle du FOV.
